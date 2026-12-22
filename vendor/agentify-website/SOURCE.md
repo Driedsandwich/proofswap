@@ -1,0 +1,1 @@
+Copied unchanged from https://github.com/cognizant-ai-labs/agentic-web (`skills/agentify-website/scripts` and `skills/agentify-website/templates`) at tag 0.2.3, under the Apache-2.0 license in this folder. The runtime in `/runtime` is the same tag's `skills/agentify-website/runtime`, copied unchanged.

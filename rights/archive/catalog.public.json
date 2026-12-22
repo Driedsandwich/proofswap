@@ -1,0 +1,131 @@
+{
+  "destinations": {
+    "venue": "Venue handout",
+    "web": "Web",
+    "social": "Social"
+  },
+  "assets": {
+    "lighthouse-at-sunset": {
+      "title": "Lighthouse at sunset",
+      "credit": "Photo: Lantern Reach Archive / Point Collection",
+      "license": {
+        "version": "v1",
+        "uses": {
+          "venue": {
+            "decision": "usable",
+            "condition": "Printed venue handouts are allowed with credit."
+          },
+          "web": {
+            "decision": "usable",
+            "condition": "Event-page use is allowed with credit."
+          },
+          "social": {
+            "decision": "usable",
+            "condition": "Event posts on Social are allowed with credit."
+          }
+        }
+      }
+    },
+    "harbor-map": {
+      "title": "Harbor map",
+      "credit": "Map: Lantern Reach Archive / Inlet Collection",
+      "license": {
+        "version": "v1",
+        "uses": {
+          "venue": {
+            "decision": "usable",
+            "condition": "Printed venue handouts are allowed with credit."
+          },
+          "web": {
+            "decision": "usable",
+            "condition": "Event-page use is allowed with credit."
+          },
+          "social": {
+            "decision": "review",
+            "condition": "Ask the rights holder before posting this map on Social."
+          }
+        }
+      }
+    },
+    "harbor-map-detail": {
+      "title": "Central docks map detail",
+      "credit": "Map: Lantern Reach Archive",
+      "license": {
+        "version": "v2",
+        "uses": {
+          "venue": {
+            "decision": "usable",
+            "condition": "Printed venue handouts are allowed with credit."
+          },
+          "web": {
+            "decision": "usable",
+            "condition": "Event-page use is allowed with credit."
+          },
+          "social": {
+            "decision": "usable",
+            "condition": "The central docks detail may appear in an event post with the listed map credit."
+          }
+        }
+      }
+    }
+  },
+  "offers": {
+    "docks-social": {
+      "assetId": "harbor-map-detail",
+      "credit": "Map: Lantern Reach Archive",
+      "license": {
+        "version": "v2",
+        "uses": {
+          "venue": {
+            "decision": "usable",
+            "condition": "Printed venue handouts are allowed with credit."
+          },
+          "web": {
+            "decision": "usable",
+            "condition": "Event-page use is allowed with credit."
+          },
+          "social": {
+            "decision": "usable",
+            "condition": "The central docks detail may appear in an event post with the listed map credit."
+          }
+        }
+      }
+    },
+    "docks-credit": {
+      "assetId": "harbor-map-detail",
+      "credit": "Map: Lantern Reach Archive / Docks Collection",
+      "license": {
+        "version": "v3",
+        "uses": {
+          "venue": {
+            "decision": "usable",
+            "condition": "Printed venue handouts are allowed with credit."
+          },
+          "web": {
+            "decision": "usable",
+            "condition": "Event-page use is allowed with credit."
+          },
+          "social": {
+            "decision": "usable",
+            "condition": "Use the central docks detail in one event post with the collection credit."
+          }
+        }
+      }
+    }
+  },
+  "alternatives": {
+    "harbor-map": [
+      "docks-social",
+      "docks-credit"
+    ]
+  },
+  "counters": [
+    {
+      "id": "single_post",
+      "message": "Can we use the detail in a single event post with the collection credit?",
+      "reply": "The archive offers a single event post with the collection credit.",
+      "offerId": "docks-credit"
+    }
+  ],
+  "holder": "Lantern Reach Archive"
+}

@@ -1,0 +1,7 @@
+/publication/
+/local-bundle/
+/public-bundle/
+/upstream-sources/
+node_modules/
+.vercel/
+.DS_Store

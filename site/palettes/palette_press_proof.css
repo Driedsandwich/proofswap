@@ -1,0 +1,82 @@
+/* Press Proof | Proofswap */
+:root {
+  --background: #262830;
+  --surface: #F3F4F5;
+  --surface-strong: #3E414C;
+  --border: #9B9EAA;
+  --text: #FAF8F2;
+  --text-muted: #C4C7D0;
+  --accent: #533495;
+  --on-accent: #FFFFFF;
+  --success: #3A4249;
+  --on-success: #FFFFFF;
+  --danger: #A43F2F;
+  --on-danger: #FFFFFF;
+  --warning: #51402D;
+  --on-warning: #FFFFFF;
+  --focus: #3667AA;
+  --decision-1: #00666F;
+  --decision-2: #741B39;
+  --decision-3: #865B0D;
+  --paper: #FFFDFC;
+  --header: #24262E;
+  --surface-text: #181C27;
+  --surface-text-muted: #515763;
+  --rule: #C9C6BC;
+  --input: #CED0D7;
+  --input-selected: #F5F5F7;
+  --focus-frame: #AED0FF;
+  --on-decision: #FFFFFF;
+  --series-current: #454953;
+  --series-proposed: #2B4256;
+}
+
+/* audit:contrast body normal --text --background */
+/* audit:contrast muted-copy normal --text-muted --background */
+/* audit:contrast on-accent normal --on-accent --accent */
+/* audit:contrast decision-1-mark nontext --decision-1 --surface */
+
+/* audit:ladder grayscale
+   --background --surface --surface-strong
+   --border --text-muted --text */
+
+/* audit:group decisions
+   --decision-1 --decision-2 --decision-3 */
+
+/* audit:group key-role-separation
+   --accent --success --decision-1 */
+
+/* audit:group negative-role-separation
+   --danger --decision-2 */
+
+/* audit:contrast header-copy normal --text --header */
+/* audit:contrast toolbar-copy normal --text --surface-strong */
+/* audit:contrast panel-copy normal --surface-text --surface */
+/* audit:contrast flyer-title large --surface-text --paper */
+/* audit:contrast flyer-details normal --surface-text --paper */
+/* audit:contrast panel-muted-copy normal --surface-text-muted --surface */
+/* audit:contrast input-copy normal --surface-text --input */
+/* audit:contrast selected-input-copy normal --surface-text --input-selected */
+/* audit:contrast counter-outline nontext --surface-text --input-selected */
+/* audit:contrast accept-shape nontext --accent --surface */
+/* audit:contrast decision-1-copy normal --on-decision --decision-1 */
+/* audit:contrast decision-2-copy normal --on-decision --decision-2 */
+/* audit:contrast decision-3-copy normal --on-decision --decision-3 */
+/* audit:contrast decision-2-mark nontext --decision-2 --surface */
+/* audit:contrast decision-3-mark nontext --decision-3 --surface */
+/* audit:contrast decision-2-heading large --decision-2 --surface */
+/* audit:contrast preflight-pass normal --success --surface */
+/* audit:contrast remove-label normal --danger --surface */
+/* audit:contrast on-success normal --on-success --success */
+/* audit:contrast on-danger normal --on-danger --danger */
+/* audit:contrast on-warning normal --on-warning --warning */
+/* audit:contrast focus-on-panel nontext --focus --surface */
+/* audit:contrast focus-on-toolbar nontext --focus-frame --surface-strong */
+/* audit:contrast current-caption normal --series-current --surface */
+/* audit:contrast proposed-caption normal --series-proposed --surface */
+
+/* audit:group action-and-decisions
+   --accent --decision-1 --decision-2 --decision-3 */
+
+/* audit:group caution-role-separation
+   --warning --decision-3 */

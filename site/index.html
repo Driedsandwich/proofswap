@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proofswap checks sample photo terms for a flyer and compares replacement offers.">
+  <title>Proofswap</title>
+  <link rel="stylesheet" href="./palettes/palette_press_proof.css">
+  <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./assistant.css">
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./site.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <h1 id="site-name">Proofswap</h1>
+      <button class="export-button" id="export" type="button" disabled>
+        <span class="download-icon" aria-hidden="true">↓</span>
+        Export credits
+      </button>
+    </div>
+  </header>
+
+  <section class="publishing" aria-label="Publishing destinations">
+    <div class="frame publishing-inner">
+      <fieldset class="destinations" id="destinations" disabled>
+        <legend class="visually-hidden">Primary publishing destination</legend>
+        <label><input type="radio" name="destination" value="venue" checked><span id="venue-label">Venue handout</span></label>
+        <label><input type="radio" name="destination" value="web"><span>Web</span></label>
+        <label><input type="radio" name="destination" value="social"><span>Social</span></label>
+      </fieldset>
+      <label class="web-toggle" id="web-option">
+        <input type="checkbox" id="also-web" disabled>
+        <span>Also publish on Web</span>
+      </label>
+    </div>
+    <div class="frame assistant-change" id="destination-change" aria-live="polite"></div>
+  </section>
+
+  <main class="frame">
+    <section class="introduction" aria-label="Start here">
+      <div class="intro-copy">
+        <p class="start"><strong>Start here:</strong> Turn on <strong>Also publish on Web</strong> to check the flyer’s photo rights for both destinations.</p>
+        <p>These controls run no model, send nothing and cost nothing. The assistant below sends what you type and the page details it reads to your model provider.</p>
+      </div>
+      <a class="glossary-link" id="glossary-link" href="#words">Words used here <span aria-hidden="true">↘</span></a>
+    </section>
+
+    <p class="page-status" id="page-status" role="status" tabindex="-1">Loading flyer…</p>
+    <noscript><p>Enable JavaScript to try the flyer and check its photo rights.</p></noscript>
+
+    <div class="workspace" id="workspace" hidden>
+      <section class="stage" aria-label="Flyer preview">
+        <article class="flyer" aria-labelledby="flyer-title">
+          <header class="flyer-header">
+            <h2 id="flyer-title"></h2>
+            <p id="flyer-dates" class="flyer-dates"></p>
+            <p id="flyer-venue" class="flyer-venue"></p>
+          </header>
+          <div id="placements" class="placements"></div>
+        </article>
+      </section>
+
+      <aside class="inspector" aria-label="Selected photo and rights exchange">
+        <div id="selected-photo"></div>
+        <div id="offer"></div>
+        <p class="panel-status" id="panel-status" role="status" tabindex="-1"></p>
+        <div class="assistant-change" id="rights-change" aria-live="polite"></div>
+
+        <section class="panel-section exchange" aria-labelledby="exchange-heading">
+          <div class="section-heading">
+            <h2 id="exchange-heading">Proposal history</h2>
+          </div>
+          <div id="history"></div>
+        </section>
+
+        <section class="panel-section tools" aria-label="Network check and request information">
+          <div class="section-heading">
+            <h2 id="preflight-name">Peer network check</h2>
+          </div>
+          <p id="preflight" role="status">Not run yet. Runs only when you ask the assistant to contact a rights holder or translate a credit.</p>
+          <p class="usage-check" id="usage-check" hidden></p>
+          <p id="credit-translation" role="status" hidden></p>
+          <details class="ledger" open>
+            <summary>Request ledger</summary>
+            <dl id="ledger"></dl>
+          </details>
+        </section>
+      </aside>
+
+      <details class="glossary" id="words">
+        <summary>Words used here</summary>
+        <dl>
+          <div><dt>Edition</dt><dd>The flyer prepared for a particular place, such as a venue handout or the event page.</dd></div>
+          <div><dt>Rights holder</dt><dd>The source that sets how a photo or map may be used.</dd></div>
+          <div><dt>Usable</dt><dd>The rules allow the selected uses when you follow the listed terms.</dd></div>
+          <div><dt>Needs review</dt><dd>The rules call for a check before publication.</dd></div>
+          <div><dt>Not for this use</dt><dd>At least one selected destination is outside the current terms.</dd></div>
+          <div><dt>Counteroffer</dt><dd>A different photo, crop, or set of terms offered in response to a request.</dd></div>
+          <div><dt>Counter</dt><dd>Answer an offer with one of the rights holder’s published counterproposals, using the terms copy on this page. Only the assistant sends it to the rights holder, after you approve.</dd></div>
+          <div><dt>Export credits</dt><dd>Saves a text file of the credits for the usable photos on your device. It sends nothing.</dd></div>
+          <div><dt>Terms version</dt><dd>The revision of the usage terms, such as v3.</dd></div>
+          <div><dt>Peer Preflight</dt><dd>A live check of a rights holder network before the assistant contacts it. Pass or Caution can proceed with your permission. Block skips the network.</dd></div>
+          <div><dt>Usage check</dt><dd>The read other sites call at this desk’s address. It applies the published terms to the placements and destinations they supply.</dd></div>
+        </dl>
+      </details>
+    </div>
+<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+  <h2 id="assistant-heading">Ask the editorial assistant</h2>
+  <p>Compare usage terms or ask for a live rights holder check.</p>
+  <p class="assistant-note">Your messages and page details go to the model provider you choose. The page previews the assistant's destination changes, local counters and offer acceptance with Stop, then offers Undo. It asks before removing a placement or contacting Peer Preflight, a rights holder or Lingo Bridge.</p>
+  <p class="assistant-note">Contacting a rights holder or translating credits first sends that network’s address and a random request ID to Peer Preflight, after you approve. After you approve the next card, the request runs in this browser on your selected model, using your key. For a rights holder, your model provider receives the action name, the photo ID, the chosen uses and any offer or counter ID, and the network’s public instructions. For Lingo Bridge, it receives the credit lines, the language name and the network’s public instructions. The Lingo Bridge site itself is asked only for its published files, not for your credit lines.</p>
+  <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+  <div id="agent-app">
+    <div data-ns-slot="header"></div>
+    <div class="assistant-panels">
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+    </div>
+    <div data-ns-slot="settings"></div>
+  </div>
+</section>
+  </main>
+
+</body>
+</html>

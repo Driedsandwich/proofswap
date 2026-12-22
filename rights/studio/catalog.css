@@ -1,0 +1,20 @@
+html { color: #182230; background: #f0f1f2; font: 1rem/1.55 system-ui, sans-serif; }
+body { margin: 0; }
+main { width: min(920px, calc(100% - 2rem)); margin: 2rem auto; }
+article { padding: 1rem; margin-block: 1rem; border: 1px solid #b7b1a5; background: #fcfdfe; }
+article h3, article p { margin: 0; }
+#assistant { margin-top: 3rem; }
+#agent-app {
+  --ns-font: system-ui, sans-serif;
+  --ns-primary: #303b52;
+  --ns-accent: #303b52;
+  --ns-bg: #fcfdfe;
+  --ns-panelbg: #fcfdfe;
+  --ns-msgbg: #e6e7e8;
+  --ns-fg: #182230;
+  --ns-muted: #495660;
+  --ns-border: #b7b1a5;
+}
+.assistant-panels { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 1rem; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 580px; }
+@media (max-width: 720px) { .assistant-panels { grid-template-columns: minmax(0, 1fr); } }

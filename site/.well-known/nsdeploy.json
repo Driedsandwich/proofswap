@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "proofswap",
+      "front_man": "proofswap",
+      "aliases": [
+        "proofswap"
+      ],
+      "url": "proofswap"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample image rights catalog</title>
+  <link rel="stylesheet" href="./catalog.css">
+  <script type="module" src="./page.js"></script>
+  <script type="module" src="./site.js"></script>
+</head>
+<body>
+  <main>
+    <h1 id="holder">Image rights catalog</h1>
+    <p>Sample assets, conditions, and credits for an editorial exercise.</p>
+    <div id="catalog"></div>
+    <section id="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask about the catalog</h2>
+      <p>Your messages and the information the assistant reads from this page go to the model provider you choose.</p>
+      <p id="assistant-status" role="status">Connecting the assistant. The catalog is available above.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

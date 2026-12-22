@@ -1,0 +1,32 @@
+{
+  "active": "public",
+  "editor": {
+    "brand": "Proofswap",
+    "network": "proofswap",
+    "public": "https://driedsandwich.github.io/proofswap/"
+  },
+  "studio": {
+    "brand": "Studio Kite",
+    "network": "studio_rights",
+    "public": "https://proofswap-rights.vercel.app/studio/"
+  },
+  "archive": {
+    "brand": "Lantern Reach Archive",
+    "network": "archive_rights",
+    "public": "https://proofswap-archive.vercel.app/archive/"
+  },
+  "preflight": {
+    "brand": "Peer Preflight",
+    "url": "https://driedsandwich.github.io/peer-preflight-lab/app/preflight"
+  },
+  "lingo": {
+    "brand": "Lingo Bridge",
+    "url": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge",
+    "tool": "lingo_bridge"
+  },
+  "local": {
+    "editor": "http://127.0.0.1:8080",
+    "studio": "http://localhost:8081",
+    "archive": "http://localhost:8082"
+  }
+}

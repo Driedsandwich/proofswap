@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "archive_rights",
+  "front_man": "archive_rights",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

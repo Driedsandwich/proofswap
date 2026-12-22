@@ -1,0 +1,248 @@
+{
+  "studio": {
+    "destinations": {
+      "venue": "Venue handout",
+      "web": "Web",
+      "social": "Social"
+    },
+    "assets": {
+      "pier-at-dusk": {
+        "title": "Pier at dusk",
+        "credit": "Photo: Studio Kite",
+        "license": {
+          "version": "v2",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "blocked",
+              "condition": "Licensed for printed handouts only."
+            },
+            "social": {
+              "decision": "blocked",
+              "condition": "Licensed for printed handouts only."
+            }
+          }
+        }
+      },
+      "pier-web-crop": {
+        "title": "Pier at dusk — web crop 1600 px",
+        "credit": "Photo: Studio Kite",
+        "license": {
+          "version": "v3",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Web use on the event page until 2027-03-31; no edits except cropping."
+            },
+            "social": {
+              "decision": "blocked",
+              "condition": "The web crop is licensed for venue handouts and the event page only."
+            }
+          }
+        }
+      }
+    },
+    "offers": {
+      "pier-march": {
+        "assetId": "pier-web-crop",
+        "credit": "Photo: Studio Kite",
+        "license": {
+          "version": "v3",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Web use on the event page until 2027-03-31; no edits except cropping."
+            },
+            "social": {
+              "decision": "blocked",
+              "condition": "The web crop is licensed for venue handouts and the event page only."
+            }
+          }
+        }
+      },
+      "pier-april": {
+        "assetId": "pier-web-crop",
+        "credit": "Photo: Studio Kite / Harbor Collection",
+        "license": {
+          "version": "v4",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with the updated credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Web use on the event page until 2027-04-30; keep the updated credit and make no edits except cropping."
+            },
+            "social": {
+              "decision": "blocked",
+              "condition": "The web crop is licensed for venue handouts and the event page only."
+            }
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "pier-at-dusk": [
+        "pier-march",
+        "pier-april"
+      ]
+    },
+    "counters": [
+      {
+        "id": "april",
+        "message": "Could we keep the photo on the event page through 30 April 2027?",
+        "reply": "The public offer now extends event-page use through 30 April.",
+        "offerId": "pier-april"
+      },
+      {
+        "id": "social",
+        "message": "Could we also post the crop on Social?",
+        "reply": "Social use is outside the public offer. The previous offer is still available."
+      }
+    ],
+    "holder": "Studio Kite"
+  },
+  "archive": {
+    "destinations": {
+      "venue": "Venue handout",
+      "web": "Web",
+      "social": "Social"
+    },
+    "assets": {
+      "lighthouse-at-sunset": {
+        "title": "Lighthouse at sunset",
+        "credit": "Photo: Lantern Reach Archive / Point Collection",
+        "license": {
+          "version": "v1",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Event-page use is allowed with credit."
+            },
+            "social": {
+              "decision": "usable",
+              "condition": "Event posts on Social are allowed with credit."
+            }
+          }
+        }
+      },
+      "harbor-map": {
+        "title": "Harbor map",
+        "credit": "Map: Lantern Reach Archive / Inlet Collection",
+        "license": {
+          "version": "v1",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Event-page use is allowed with credit."
+            },
+            "social": {
+              "decision": "review",
+              "condition": "Ask the rights holder before posting this map on Social."
+            }
+          }
+        }
+      },
+      "harbor-map-detail": {
+        "title": "Central docks map detail",
+        "credit": "Map: Lantern Reach Archive",
+        "license": {
+          "version": "v2",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Event-page use is allowed with credit."
+            },
+            "social": {
+              "decision": "usable",
+              "condition": "The central docks detail may appear in an event post with the listed map credit."
+            }
+          }
+        }
+      }
+    },
+    "offers": {
+      "docks-social": {
+        "assetId": "harbor-map-detail",
+        "credit": "Map: Lantern Reach Archive",
+        "license": {
+          "version": "v2",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Event-page use is allowed with credit."
+            },
+            "social": {
+              "decision": "usable",
+              "condition": "The central docks detail may appear in an event post with the listed map credit."
+            }
+          }
+        }
+      },
+      "docks-credit": {
+        "assetId": "harbor-map-detail",
+        "credit": "Map: Lantern Reach Archive / Docks Collection",
+        "license": {
+          "version": "v3",
+          "uses": {
+            "venue": {
+              "decision": "usable",
+              "condition": "Printed venue handouts are allowed with credit."
+            },
+            "web": {
+              "decision": "usable",
+              "condition": "Event-page use is allowed with credit."
+            },
+            "social": {
+              "decision": "usable",
+              "condition": "Use the central docks detail in one event post with the collection credit."
+            }
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "harbor-map": [
+        "docks-social",
+        "docks-credit"
+      ]
+    },
+    "counters": [
+      {
+        "id": "single_post",
+        "message": "Can we use the detail in a single event post with the collection credit?",
+        "reply": "The archive offers a single event post with the collection credit.",
+        "offerId": "docks-credit"
+      }
+    ],
+    "holder": "Lantern Reach Archive"
+  }
+}
