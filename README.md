@@ -40,6 +40,8 @@ Follow [the six desk steps](site/README.md#try-it-by-hand). The controls read th
 
 With the desk running, open **AI model settings**, select or enter a model service that accepts requests from a browser page (a router) and a model, and save your own key there. Your messages and the page data the assistant reads are sent to the model provider you choose. Delete the saved setup and close the tab after checking.
 
+**Which model.** Chat needs a model that can call tools. `gpt-5.5` worked on the public page on December 23, 2026. OpenAI refused `gpt-6-luna` and `gpt-5.6-luna` in our tests: their default reasoning setting does not accept tools through Chat Completions, which this runtime uses. The organizer's default model was not tested.
+
 The published default from the organizer template uses hosted Otari and `alibaba/qwen3.8-flash`, with a visitor key. There is no publisher-funded inference path.
 
 Try these requests in order.
