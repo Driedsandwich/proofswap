@@ -1,0 +1,57 @@
+{
+  "flyer": {
+    "title": "Harbor Light Photo Week",
+    "titleLines": [
+      "Harbor Light",
+      "Photo Week"
+    ],
+    "dates": "12\u201318 March 2027",
+    "venue": "Harbor Gallery"
+  },
+  "slots": [
+    {
+      "id": "lighthouse",
+      "assetId": "lighthouse-at-sunset"
+    },
+    {
+      "id": "pier",
+      "assetId": "pier-at-dusk"
+    },
+    {
+      "id": "map",
+      "assetId": "harbor-map"
+    }
+  ],
+  "assets": {
+    "lighthouse-at-sunset": {
+      "art": "lighthouse",
+      "viewBox": "0 0 720 230",
+      "description": "A lighthouse stands on a rocky shore as the sun sets over the water.",
+      "holder": "archive"
+    },
+    "pier-at-dusk": {
+      "art": "pier",
+      "viewBox": "0 0 720 230",
+      "description": "A row of lamps lights a pier over the harbor at dusk.",
+      "holder": "studio"
+    },
+    "harbor-map": {
+      "art": "map",
+      "viewBox": "0 0 720 230",
+      "description": "A street map shows the curved waterfront and its docks.",
+      "holder": "archive"
+    },
+    "pier-web-crop": {
+      "art": "pier",
+      "viewBox": "225 19 495 158.125",
+      "description": "A closer crop of the pier brings the foremost lamp into view.",
+      "holder": "studio"
+    },
+    "harbor-map-detail": {
+      "art": "map",
+      "viewBox": "148 22 545 174",
+      "description": "A detail of the harbor map shows the central docks.",
+      "holder": "archive"
+    }
+  }
+}

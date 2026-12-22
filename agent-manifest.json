@@ -1,0 +1,88 @@
+{
+  "brand": "Proofswap",
+  "networks": [
+    {
+      "name": "proofswap",
+      "front_man": "proofswap",
+      "hocon": "./proofswap.network.json",
+      "description": "Check the photo terms for a flyer and compare a replacement before recording a choice.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Why is the pier blocked for Web?",
+        "Compare the current pier terms with the replacement.",
+        "Ask the pier rights holder for an option after Peer Preflight.",
+        "Remove the pier from the flyer.",
+        "Can you pay for the photo?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://driedsandwich.github.io",
+    "https://lingo-bridge-271272218381.us-central1.run.app",
+    "https://proofswap-rights.vercel.app",
+    "https://proofswap-archive.vercel.app"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "The desk contacts only the listed peers after visitor approval."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "proofswap",
+    "front_man": "proofswap",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#533495"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "proofswap",
+        "front_man": "proofswap",
+        "aliases": [
+          "proofswap"
+        ],
+        "url": "proofswap"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "set_destination",
+      "inspect_asset",
+      "ask_rights_holder",
+      "accept_offer",
+      "counter_offer",
+      "remove_placement",
+      "export_credits",
+      "translate_credits",
+      "check_edition"
+    ]
+  }
+}
