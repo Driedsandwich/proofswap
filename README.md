@@ -53,9 +53,11 @@ Try these requests in order.
 
 Peer Preflight and Lingo Bridge keep their configured public URLs in both address presets.
 
-#### Keyed chat and hosted calls to verify
+#### What was checked on the public site
 
-The browser flow with a visitor key, hosted calls to Peer Preflight, the rights sites and Lingo Bridge, production CORS and frame permissions, and the minimum model size are unverified.
+Checked on December 23, 2026 in Chrome on the public address: with `gpt-5.5` as the model, a chat request changed the destination, asked Peer Preflight and then Studio Kite after separate consent cards, and accepted the offer. All three placements became usable.
+
+Unverified: the default model, any smaller model, the archive's rights site in a live chat, and translation through Lingo Bridge.
 
 ## Linked sites and public reads
 
