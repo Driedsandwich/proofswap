@@ -120,3 +120,7 @@ The bundled runtime applies policy, resolves exact exports, validates the graph,
 - [nsDeploy browser runtime](https://github.com/cognizant-ai-lab/nsdeploy/tree/53a787c/nsdeploy/runtime)
 - [Neuro SAN HOCON reference](https://github.com/cognizant-ai-lab/neuro-san/blob/main/docs/agent_hocon_reference.md)
 - [Organizer listing for hosted agentic websites](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md)
+
+## License
+
+Project code is [Apache-2.0](LICENSE). The agent network runs in the page on the challenge organizer's browser runtime, release 0.2.3, copied unchanged with its [license](runtime/LICENSE.txt). The organizer's scripts and templates are also unchanged copies; their [source](vendor/agentify-website/SOURCE.md) and [license](vendor/agentify-website/LICENSE) are in the same folder.
