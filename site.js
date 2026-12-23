@@ -243,7 +243,7 @@ export class AssistantMount {
     const details = { Asset: selected.asset.title, Destinations: current.uses.join(", "), "Rights holder": selected.asset.origin };
     if (args.counterId) {
       const offer = selected.offer;
-      if (!offer) return { refusal: "There is no matching pending offer for this placement." };
+      if (!offer) return { refusal: "This placement has no pending offer to counter. Ask again without a counter ID, or set the new destination first." };
       details.Replacement = offer.asset.title;
       details.Terms = offer.license.version;
       details.Credit = offer.credit;
