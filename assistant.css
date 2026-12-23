@@ -121,3 +121,5 @@ body > dialog button { margin-right: 8px; }
   --ns-border: var(--rule);
   color: var(--surface-text);
 }
+
+.assistant > p { margin-block: .5rem; }
